@@ -19,44 +19,24 @@
 
 ## Featured Projects · 精选作品
 
-### WebGL2 Live2D Studios (Zero-SDK · Local Face Tracking)
+### WebGL2 Live2D Studio (Zero-SDK · Local Face Tracking)
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://zwewinnaing08-art.github.io/starcat-live2d-studio/">
-        <img src="https://raw.githubusercontent.com/zwewinnaing08-art/starcat-live2d-studio/main/public/model/master_front.png" alt="StarCat Live2D Studio" height="290" />
-      </a>
-      <br />
-      <strong>星穹猫娘 · StarCat Live2D Studio</strong>
-      <br />
-      <sub>71-part full-body rig · 4×4 Bézier FFD · Hardware Stencil · Physics3 · Local MediaPipe ARKit 52</sub>
-      <br /><br />
-      <a href="https://zwewinnaing08-art.github.io/starcat-live2d-studio/">
-        <img src="https://img.shields.io/badge/Live%20Demo-Open-2ea44f?style=flat-square" alt="Live Demo" />
-      </a>
-      <a href="https://github.com/zwewinnaing08-art/starcat-live2d-studio">
-        <img src="https://img.shields.io/badge/Source-Repo-24292f?style=flat-square&logo=github" alt="Source Repo" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://zwewinnaing08-art.github.io/chibi-live2d-studio/">
-        <img src="https://raw.githubusercontent.com/zwewinnaing08-art/chibi-live2d-studio/main/public/model/master_front.png" alt="Chibi Live2D Studio" height="290" />
-      </a>
-      <br />
-      <strong>星猫小魔女 · Chibi Live2D Studio</strong>
-      <br />
-      <sub>47-part chibi rig · 4×4 Bézier FFD · Hardware Stencil · Physics3 · Local MediaPipe ARKit 52</sub>
-      <br /><br />
-      <a href="https://zwewinnaing08-art.github.io/chibi-live2d-studio/">
-        <img src="https://img.shields.io/badge/Live%20Demo-Open-2ea44f?style=flat-square" alt="Live Demo" />
-      </a>
-      <a href="https://github.com/zwewinnaing08-art/chibi-live2d-studio">
-        <img src="https://img.shields.io/badge/Source-Repo-24292f?style=flat-square&logo=github" alt="Source Repo" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://zwewinnaing08-art.github.io/starcat-live2d-studio/">
+    <img src="https://raw.githubusercontent.com/zwewinnaing08-art/starcat-live2d-studio/main/public/model/master_front.png" alt="StarCat Live2D Studio" height="320" />
+  </a>
+  <br />
+  <strong>星穹猫娘 · StarCat Live2D Studio</strong>
+  <br />
+  <sub>71-part full-body rig · 4×4 Bézier FFD · Hardware Stencil · Physics3 · Local MediaPipe ARKit 52</sub>
+  <br /><br />
+  <a href="https://zwewinnaing08-art.github.io/starcat-live2d-studio/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Open-2ea44f?style=flat-square" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/zwewinnaing08-art/starcat-live2d-studio">
+    <img src="https://img.shields.io/badge/Source-Repo-24292f?style=flat-square&logo=github" alt="Source Repo" />
+  </a>
+</div>
 
 ### Interactive 3D & Web Experiences
 
